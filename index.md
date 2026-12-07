@@ -63,9 +63,9 @@ All the recordings from the previous summer school's lectures are available [her
 ### Schedule
 Each day will consist of a mix of background on key topics, hands-on examples both in software and with select hardware deployments, and research talks from leaders in the field.
 
-**Overview**
+**Overview (Tentative)**
 
-An overview of the schedule can be found below. Additional speakers will be added as we near the summer school!
+An overview of the schedule can be found below. This is a tentative list, additional speakers will be added as we near the summer school!
 <!--The full detailed schedule is available [**here**]().-->
 {% include schedule_table table_data = site.data.schedule %}
 

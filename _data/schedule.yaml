@@ -1,8 +1,8 @@
 headers:
  - "Day"
  - "Date"
- - "Topics"
- - "Speakers"
+ - "Topics (Tentative)"
+ - "Speakers (Tentative)"
 
 days:
   - number: "1"
@@ -88,7 +88,7 @@ days:
       - time: "Morning"
         name: "Differentiable Simulation for Robotics"
       - time: "Noon"
-        name: "Resilient Multi-modal Perception"
+        name: "Vision Language Action Models for Robotics"
       - time: "Afternoon"
         name: "State Estimation and SLAM"
     speakers:
